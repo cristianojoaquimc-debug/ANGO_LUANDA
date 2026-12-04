@@ -1,0 +1,22 @@
+<!doctype html><html lang="pt"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101923"><title>CJ WORLD: LUANDA</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#91cce0;font-family:Arial;touch-action:none}
+#game{position:fixed;inset:0}canvas{display:block}#hud{position:fixed;inset:0;pointer-events:none;color:white;text-shadow:0 2px 5px #000}
+#brand{position:absolute;top:14px;left:14px;font-weight:900;font-size:18px}#mission{position:absolute;top:46px;left:14px;background:#101923c9;padding:9px 12px;border-radius:10px;font-size:12px}
+#hint{position:absolute;top:14px;right:14px;background:#101923bb;padding:8px;border-radius:9px;font-size:11px}
+#stick{position:absolute;left:22px;bottom:25px;width:126px;height:126px;border-radius:50%;background:#ffffff30;border:2px solid #ffffff80;touch-action:none}
+#nub{position:absolute;width:52px;height:52px;border-radius:50%;background:#ffffffb8;left:35px;top:35px}
+#buttons{position:absolute;right:22px;bottom:28px;display:flex;gap:12px;align-items:end}
+.action{width:62px;height:62px;border-radius:50%;border:2px solid #ffffffa0;background:#172b42d9;color:white;font-weight:bold;font-size:11px}
+#jump{width:72px;height:72px;background:#ef9e2bd9}
+#toast{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:#101923d9;padding:8px 12px;border-radius:9px;font-size:11px;white-space:nowrap}
+</style></head><body><div id="game"></div><div id="hud">
+<div id="brand">CJ WORLD <span style="color:#ffbd55">: LUANDA</span></div>
+<div id="mission">MISSÃO 01 · EXPLORA A CIDADE<br><b id="status">Bem-vindo a Luanda!</b></div>
+<div id="hint">PROTÓTIPO 3D · ALPHA 0.1</div></div>
+<div id="stick"><div id="nub"></div></div><div id="buttons">
+<button class="action" id="run">CORRER</button><button class="action" id="jump">SALTAR</button></div>
+<div id="toast">Usa o joystick para explorar a cidade</div>
+<script type="module" src="/src/main.js"></script></body></html>

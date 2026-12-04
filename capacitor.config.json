@@ -1,0 +1,6 @@
+{
+  "appId": "com.cjworld.luanda",
+  "appName": "CJ WORLD: LUANDA",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
